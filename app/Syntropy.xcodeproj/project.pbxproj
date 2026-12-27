@@ -258,6 +258,7 @@
 				50D28FA92F7AC713006A7304 /* Timer.swift */,
 				50D28FAD2F7BA759006A7304 /* URL.swift */,
 				503D1B3D2F31FF47005B8A98 /* View.swift */,
+				503D1B3B2F31FF47005B8A98 /* ResultBuilder.swift */,
 			);
 			path = extensions;
 			sourceTree = "<group>";
@@ -273,7 +274,6 @@
 				50E4B0C62FF18581008D625B /* HVStack.swift */,
 				50D28FBB2F7FA07E006A7304 /* OperationType.swift */,
 				503C965C2FEE813E00972B60 /* Previewer.swift */,
-				503D1B3B2F31FF47005B8A98 /* ResultBuilder.swift */,
 				50D28FCF2F82DB0C006A7304 /* TimelineViewPolyfill.swift */,
 				50D28FD12F82E915006A7304 /* ValueState.swift */,
 			);

@@ -84,7 +84,7 @@ struct ToolbarCustom_Preview: PreviewProvider {
                 }
                 ToolbarCustom_Spacer(flexibility: .infinity)
                 ToolbarCustom_FieldSearch(
-                    text: Binding.constant(""),
+                    text: .constant(""),
                     minWidth: 100,
                     maxWidth: 200
                 )
